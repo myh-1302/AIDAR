@@ -1,0 +1,26 @@
+# Environment & Secrets
+.env
+x_cookies.json
+
+# Data directories (downloaded/processed data)
+data/
+
+# Large files
+test.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

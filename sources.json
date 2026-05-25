@@ -1,0 +1,23 @@
+[
+  {
+    "type": "org",
+    "name": "OpenAI",
+    "website": "https://openai.com",
+    "channels": [
+      {"platform": "rss", "url": "https://openai.com/news/rss.xml"},
+      {"platform": "x", "id": "OpenAI"},
+      {"platform": "github", "id": "openai"}
+    ],
+    "category": "blog",
+    "priority": 1
+  },
+  {
+    "type": "feed",
+    "name": "arXiv CS.AI",
+    "channel": {"platform": "rss", "url": "https://rss.arxiv.org/rss/cs.AI"},
+    "category": "paper",
+    "tags": ["ai"],
+    "priority": 1
+  }
+
+]
